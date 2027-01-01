@@ -1,1 +1,3 @@
-# rexicon_dev.github.io
+# Rexicon
+
+https://rexicon.definitivetranslation.com
